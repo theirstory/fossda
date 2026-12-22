@@ -1,0 +1,174 @@
+{
+  "metadata": [
+    {
+      "title": "Introduction and Background",
+      "timecode": "00:00:00",
+      "time": {
+        "start": 0,
+        "end": null
+      },
+      "synopsis": "The interview begins with Zack Ellis and Tom Van Dewark introducing themselves and their guest Mark Surman, who provides an overview of his career focused on technology serving humanity. Mark, who is currently the president of Mozilla, reflects on his dedication to open and free technology and the evolution of the internet over the past 30 years.",
+      "keywords": "introduction, Mark Surman, Mozilla, technology, humanity, open source, career"
+    },
+    {
+      "title": "Early Interests in Politics and Media",
+      "timecode": "00:04:58",
+      "time": {
+        "start": 298,
+        "end": null
+      },
+      "synopsis": "Mark discusses his early interest in politics and media, reflecting on key events like the assassination attempts on John Lennon and Ronald Reagan. He details his punk rock upbringing in a small town in Ontario and his engagement with the anti-nuclear movement, which spurred his interest in the intersection of culture, media, and politics.",
+      "keywords": "politics, media, John Lennon, Ronald Reagan, punk rock, anti-nuclear movement, culture"
+    },
+    {
+      "title": "Family Influence and Early Activism",
+      "timecode": "00:14:58",
+      "time": {
+        "start": 898,
+        "end": null
+      },
+      "synopsis": "Mark talks about the influence of his family, particularly his father's advocacy for mental health and his mother's teaching career and involvement in the cooperative movement. He also recounts starting a non-profit to support the anti-nuclear movement and forming his first significant relationship through activism.",
+      "keywords": "family, activism, mental health, teaching, cooperative movement, anti-nuclear"
+    },
+    {
+      "title": "Introduction to Media and Censorship Experience",
+      "timecode": "00:23:52",
+      "time": {
+        "start": 1432,
+        "end": null
+      },
+      "synopsis": "Mark shares his experience working at a commercial TV station in high school, which included making a commercial for a peace group and experiencing censorship from station management. This experience solidified his belief that media should not be controlled by powerful entities.",
+      "keywords": "media, censorship, TV station, commercial, peace group, influence"
+    },
+    {
+      "title": "University Education and Independent Studies",
+      "timecode": "00:36:38",
+      "time": {
+        "start": 2198,
+        "end": null
+      },
+      "synopsis": "Mark describes his education journey, including studying film at Queen's University and later Toronto Metropolitan University for a more hands-on approach. His experience in university shaped his understanding of media production and theory and led to a custom degree in community media.",
+      "keywords": "education, university, Queen's University, Toronto Metropolitan University, film, media"
+    },
+    {
+      "title": "Pioneering Role in Non-Profit Internet Services",
+      "timecode": "00:43:49",
+      "time": {
+        "start": 2629,
+        "end": null
+      },
+      "synopsis": "Mark details his role at the Association for Progressive Communications, a global federation of nonprofit internet access providers. He was responsible for building internet publishing systems and was introduced to the concept and community of open source.",
+      "keywords": "internet services, non-profit, Association for Progressive Communications, open source"
+    },
+    {
+      "title": "Building the Digital Foundation",
+      "timecode": "00:45:00",
+      "time": {
+        "start": 2700,
+        "end": null
+      },
+      "synopsis": "The speaker discusses their early experiences in product management and global expansion of digital content systems. They talk about creating the Action Apps software to help activists and social enterprises publish and disseminate content, and how the model of selling internet access was being overtaken by more ubiquitous services. The necessity of creating value-added services for sustaining social enterprises is highlighted.",
+      "keywords": "product management, Action Apps, social enterprises, internet commoditization, content publishing, APC, global expansion"
+    },
+    {
+      "title": "The Shift to Open Source in Nonprofits",
+      "timecode": "00:48:00",
+      "time": {
+        "start": 2880,
+        "end": null
+      },
+      "synopsis": "Following insights gained from working with non-profits, the discussion turns toward the adoption of the internet by non-profits in the late 90s and the potential for open source solutions in this sector. The speaker reflects on efforts to encourage non-profits to adopt open source strategies amidst resistance due to unfamiliarity and potential revenue concerns. They describe their role in designing grant programs to support this transition.",
+      "keywords": "non-profits, open source advocacy, internet adoption, grant programs, resistance, open source strategies"
+    },
+    {
+      "title": "Telecentre.org and Community Impact",
+      "timecode": "00:51:00",
+      "time": {
+        "start": 3060,
+        "end": null
+      },
+      "synopsis": "The speaker recalls working on telecenter initiatives to provide digital access and training globally, especially in underserved communities. They discuss partnerships with governments and corporations to sustain social enterprises through digital means and how the rise of mobile phones eventually replaced the need for physical cyber cafes.",
+      "keywords": "Telecentre.org, digital access, social enterprises, community impact, internet training, mobile phones"
+    },
+    {
+      "title": "Championing Open Source Advocacy",
+      "timecode": "00:54:00",
+      "time": {
+        "start": 3240,
+        "end": null
+      },
+      "synopsis": "The speaker elaborates on their growing focus on open source advocacy, highlighting their efforts to integrate open source frameworks within government grants for non-profit sectors. They discuss barriers faced in shifting mindsets towards collaborative technology and economic models, as well as their involvement in publishing and promoting open source as a viable strategy.",
+      "keywords": "open source advocacy, non-profit sector, government grants, collaborative economics, technology models"
+    },
+    {
+      "title": "Publishing Challenges – A Personal Reflection",
+      "timecode": "00:57:00",
+      "time": {
+        "start": 3420,
+        "end": null
+      },
+      "synopsis": "A personal anecdote is shared about the pitfalls of publishing 'Common Space,' a book that humorously critiqued its own writers' guidelines amidst the backdrop of the dot-com crash. Although not commercially successful, the book contained early thoughts on online community and open source projects.",
+      "keywords": "Common Space, publishing, dot-com crash, online community, personal reflection"
+    },
+    {
+      "title": "Joining Mozilla – An Unexpected Opportunity",
+      "timecode": "01:04:00",
+      "time": {
+        "start": 3840,
+        "end": null
+      },
+      "synopsis": "The narrative transitions to how the speaker became Executive Director of Mozilla Foundation, recounting how they proactively reached out to Mozilla's leadership. This marked a significant shift from being an external admirer to an internal leader, navigating through an extensive interview process involving community and organizational leaders.",
+      "keywords": "Mozilla Foundation, executive director, interview process, organizational leadership, career transition"
+    },
+    {
+      "title": "Shaping Mozilla's Mission Beyond Browsers",
+      "timecode": "01:08:00",
+      "time": {
+        "start": 4080,
+        "end": null
+      },
+      "synopsis": "Upon joining Mozilla, the speaker aimed to expand its mission beyond software into broader advocacy and community engagement, evidenced by the establishment of the Mozilla Festival. This festival became a central hub for discussing and advancing Mozilla values across various domains.",
+      "keywords": "Mozilla Festival, mission expansion, community engagement, advocacy, Mozilla values"
+    },
+    {
+      "title": "Open Source Beyond Software",
+      "timecode": "01:14:00",
+      "time": {
+        "start": 4440,
+        "end": null
+      },
+      "synopsis": "The discussion shifts to the application of open source ideas beyond software into areas like open science and open education. While open science has made significant strides, open education has seen mixed success in decentralizing educational resources and credentials.",
+      "keywords": "open science, open education, decentralization, open source principles, knowledge sharing"
+    },
+    {
+      "title": "Adapting Open Source for the AI Era",
+      "timecode": "01:19:00",
+      "time": {
+        "start": 4740,
+        "end": null
+      },
+      "synopsis": "Given the unique challenges AI presents compared to traditional software, the speaker emphasizes the importance of adapting open source principles. They advocate for AI technologies to remain open and accessible, using similar frameworks that guided the early web's development.",
+      "keywords": "AI, open source adaptation, open technology stack, Mozilla's role, future strategy"
+    },
+    {
+      "title": "The Power of Community",
+      "timecode": "01:30:02",
+      "time": {
+        "start": 5402,
+        "end": null
+      },
+      "synopsis": "In this chapter, the discussion revolves around the influence of people who aim for a better, healthier, and more inclusive world. The conversation highlights the historical ebb and flow between decentralization and centralization of power, as well as selfishness and community forces. The emphasis is on the significance of collective power in keeping humanity as healthy and happy as possible.",
+      "keywords": "power, community, history, decentralization, centralization, selfishness, common good"
+    },
+    {
+      "title": "Wrap-Up",
+      "timecode": "01:31:13",
+      "time": {
+        "start": 5473,
+        "end": null
+      },
+      "synopsis": "The interviewer asks if there are any questions left unasked or any additional thoughts to share before concluding the interview. Mark expresses that while there is more to discuss, he is mindful of time constraints. The conversation concludes with mutual gratitude between participants.",
+      "keywords": "wrap-up, questions, time constraints, gratitude"
+    }
+  ]
+}

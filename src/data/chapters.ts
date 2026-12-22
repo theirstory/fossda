@@ -15,6 +15,7 @@ import karenSandlerChapters from './chapters/karen-sandler-index.json';
 import kirkMckusickChapters from './chapters/kirk-mckusick-index.json';
 import ericAllmanInterviewWithFossdaChapters from './chapters/eric-allman-interview-with-fossda-index.json';
 import catAllmanChapters from './chapters/cat-allman-index.json';
+import markSurmanChapters from './chapters/mark-surman-index.json';
 
 // Define the raw metadata type from JSON
 interface RawChapterMetadata {
@@ -139,5 +140,12 @@ export const chapterData: Record<string, ChapterData> = {
     created_at: "2025-04-13",
     updated_at: "2025-04-13",
     metadata: processChapterMetadata(catAllmanChapters.metadata)
+  },
+
+  "mark-surman": {
+    title: "Mark Surman",
+    created_at: "2026-12-22",
+    updated_at: "2026-12-22",
+    metadata: processChapterMetadata(markSurmanChapters.metadata)
   },
 }; 

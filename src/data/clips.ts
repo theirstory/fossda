@@ -1371,6 +1371,77 @@ export const clips: Clip[] = [
     ]
   },
   {
+    "id": "mark-surman-introduction-to-mark-surman",
+    "title": "Introduction to Mark Surman",
+    "startTime": 2.76,
+    "endTime": 143.19899999999998,
+    "duration": 140.439,
+    "chapter": {
+      "id": "introduction-and-background",
+      "title": "Introduction and Background"
+    },
+    "interviewId": "mark-surman",
+    "interviewTitle": "Mark Surman",
+    "transcript": "Zack Ellis: Hi, I'm Zack Ellis and joined today by Tom Van Dewark interviewing Mark Surman for FOSSDA, the Free and Open Source Stories Digital Archive. Today is October 19th, 2026. Mark, I'd love to start the interview with the same way. I start all oral history interviews and just invite you to tell us a little bit about yourself. Mark Surman: Oh, okay. Well, I'm Mark Surman, maybe I shouldn't say, well, I'm going to get into interview mode. I'm Mark Surman and I am currently the president of Mozilla. And I, I spent really the last 30 years, maybe even longer, like, most of my career focused on trying to make sure technology is in service of humanity and, and, you know, individuals and looking at really how technology can empower all of us.",
+    "themes": [
+      "exposure"
+    ]
+  },
+  {
+    "id": "mark-surman-first-experience-making-and-showcasing-films",
+    "title": "First Experience Making and Showcasing Films",
+    "startTime": 1230.6,
+    "endTime": 1384.216,
+    "duration": 153.61599999999999,
+    "chapter": {
+      "id": "family-influence-and-early-activism",
+      "title": "Family Influence and Early Activism"
+    },
+    "interviewId": "mark-surman",
+    "interviewTitle": "Mark Surman",
+    "transcript": "Mark Surman: Well, the first experience I had with making a film or a video was I had a job in high school, which is a rare thing in the 80s to have a job like this. And it only was because I was in a small town, which is I worked in the local commercial TV affiliate. Like it's, you know, the Canadian equivalent of working at NBC or ABC. But in like a small town in Idaho. And I, you know, I was the person, one of the people who played the TV shows and inserted the commercials at night or on the weekends.",
+    "themes": [
+      "projects",
+      "exposure"
+    ]
+  },
+  {
+    "id": "mark-surman-navigating-open-source-adoption-challenges",
+    "title": "Navigating Open Source Adoption Challenges",
+    "startTime": 3338.87,
+    "endTime": 3473.201,
+    "duration": 134.33100000000013,
+    "chapter": {
+      "id": "championing-open-source-advocacy",
+      "title": "Championing Open Source Advocacy"
+    },
+    "interviewId": "mark-surman",
+    "interviewTitle": "Mark Surman",
+    "transcript": "Mark Surman: So I would say that's true by, by 99 and 2000, I was moving not just from having leading an open source project, but also to becoming an advocate for, for others doing social purpose work, to adopt open source as a strategy. Zack Ellis: What sort of resistance did you get around that time for people to be adopting open source as a strategy? Mark Surman: Well, you got a lot of resistance that comes with people just not knowing a thing. Open source as a concept with those words was new. And people are like, what's that?",
+    "themes": [
+      "challenges",
+      "mission-values"
+    ]
+  },
+  {
+    "id": "mark-surman-open-source-in-the-ai-era",
+    "title": "Open Source in the AI Era",
+    "startTime": 4757.53,
+    "endTime": 4975.655,
+    "duration": 218.125,
+    "chapter": {
+      "id": "adapting-open-source-for-the-ai-era",
+      "title": "Adapting Open Source for the AI Era"
+    },
+    "interviewId": "mark-surman",
+    "interviewTitle": "Mark Surman",
+    "transcript": "Mark Surman: But to bring us right up to the future, it's not clear that it is straightforward to apply it to AI, because it's not about copyrighted static artifacts, or it's about hundreds of billions or trillions of tokens of fragments of copyrighted artifacts. But it's about things that are changing constantly over time. And so a lot of what we mean by open source does apply and is really important for AI. But we actually also have to reinvent what we mean by open source in the AI.",
+    "themes": [
+      "evolution",
+      "projects"
+    ]
+  },
+  {
     "id": "roger-dannenberg-origins-of-audacity",
     "title": "Origins of Audacity",
     "startTime": 63,

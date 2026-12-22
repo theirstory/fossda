@@ -47,7 +47,8 @@ export default async function VideoPage({ params }: Props) {
     "karen-sandler": "karen-sandler",
     "kirk-mckusick": "kirk-mckusick",
     "eric-allman-interview-with-fossda": "eric-allman-interview-with-fossda",
-    "cat-allman": "cat-allman"};
+    "cat-allman": "cat-allman",
+    "mark-surman": "mark-surman"};
 
   const transcriptFilename = idMapping[videoId] || videoId;
   const transcriptPath = path.join(process.cwd(), 'public', 'transcripts', `${transcriptFilename}.html`);
