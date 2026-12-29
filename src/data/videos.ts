@@ -32,7 +32,7 @@ export const videoData = {
     title: "Mark Surman",
     duration: "1:31:50",
     thumbnail: "/thumbnails/mark-surman.png",
-    summary: "Mark Surman traces his path from punk rock and anti-nuclear activism, shaped by his family's cooperative values, to community media, nonprofit internet services, and open source advocacy. He reflects on building Telecentre.org, the challenges of publishing Common Space through the dot-com crash, and his path at Mozilla, from executive director of the Mozilla Foundation to president of Mozilla, working to expand its mission beyond the browser. Surman also considers what open source principles mean in the age of AI and the ongoing struggle between decentralization and concentrated power.",
+    summary: "Mark Surman traces his path from punk rock and anti-nuclear activism, shaped by his family's cooperative values, to community media, nonprofit internet services, and open source advocacy. He reflects on building Telecentre.org, the challenges of publishing Commonspace through the dot-com crash, and his path at Mozilla, from executive director of the Mozilla Foundation to president of Mozilla, working to expand its mission beyond the browser. Surman also considers what open source principles mean in the age of AI and the ongoing struggle between decentralization and concentrated power.",
     sentence: "From punk rock activism to leading the Mozilla Foundation - championing community power and open technology from the early internet to the age of AI."
   },
   "cat-allman": {
